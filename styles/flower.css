@@ -15,3 +15,12 @@
     "wdth" 100;
 }
 
+span{
+  color: #E95A08;
+}
+p{
+  color: rgba(0, 0, 0, 0.5);
+}
+h2,h3{
+  font-family: "Noto Serif";
+}
